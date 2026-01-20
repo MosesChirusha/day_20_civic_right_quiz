@@ -24,6 +24,10 @@ external dependencies and can be localized for different countries.
 
 ---
 
+## Resources
+- [Demo: ](https://moseschirusha.github.io/day_20_civic_right_quiz/)
+- [Medium Article](https://moseschirusha.medium.com/i-built-a-civic-rights-quiz-to-answer-a-quiet-but-dangerous-question-do-we-actually-know-our-3cb7ec9b7d31)
+
 ## Tech Stack
 - HTML
 - CSS
